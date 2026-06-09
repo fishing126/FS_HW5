@@ -1,0 +1,18 @@
+# 臨時檔案
+*.o
+*.out
+
+# 編譯生成的執行檔
+capture
+sender
+receiver
+modifier
+
+# PDF 轉換用的暫存圖片
+pdf_pages/
+
+# 作業 PDF 原檔（不用上傳）
+*.pdf
+
+# txt 暫存
+pdf_output.txt
